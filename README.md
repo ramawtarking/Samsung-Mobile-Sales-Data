@@ -1,58 +1,76 @@
 # 📱 Samsung Mobile Sales Data Dashboard
 
+An interactive **Mobile Sales Analytics Dashboard** built using Microsoft Power BI to analyze sales performance, customer behavior, product trends, and business KPIs.
+
 ## 📊 Project Overview
 
-This project showcases an **Interactive Mobile Sales Dashboard** built using **Microsoft Power BI**. The dashboard transforms raw mobile sales data into actionable business insights through dynamic visualizations, KPI tracking, and interactive filtering.
+This project focuses on transforming mobile sales data into meaningful business insights through an interactive Power BI dashboard.
 
-### 🚀 Key Highlights
+It enables users to explore sales performance, compare mobile brands and models, monitor customer ratings, and understand payment preferences using dynamic visualizations and filters.
 
-- 💰 Total Sales Analysis
-- 📦 Total Quantity Sold
-- 🧾 Transaction Tracking
-- ⭐ Customer Ratings Analysis
-- 💳 Payment Method Insights
-- 🏙️ City-wise Sales Performance
-- 📱 Mobile Model Comparison
-- 🏷️ Brand-wise Sales Analysis
-- 📅 Monthly & Daily Sales Trends
-- 🎯 Interactive Slicers and Filters
+## 🎯 Business Objectives
 
-### 🛠️ Tools & Technologies
+- Monitor overall mobile sales performance.
+- Analyze sales across different cities.
+- Identify popular mobile brands and models.
+- Understand customer ratings and satisfaction.
+- Evaluate payment method preferences.
+- Track monthly and daily sales trends.
+- Support data-driven business decisions.
 
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Data Modeling
-- Data Visualization
+## 🚀 Dashboard Features
 
-### 📈 Dashboard Insights
+| Feature | Description |
+|---|---|
+| Total Sales | Analyze overall sales performance |
+| Quantity Sold | Track total products sold |
+| Transactions | Monitor sales transactions |
+| Customer Ratings | Understand customer feedback |
+| Payment Analysis | Compare payment methods |
+| City-wise Analysis | Evaluate regional sales performance |
+| Brand Analysis | Compare mobile brands |
+| Model Analysis | Analyze mobile model performance |
+| Sales Trends | Explore monthly and daily patterns |
 
-The dashboard helps analyze:
+## 🛠️ Tools & Technologies
 
-- Sales performance across different cities
-- Best-selling mobile brands and models
-- Customer satisfaction trends
-- Popular payment methods
-- Monthly and daily sales patterns
-- Business KPIs for decision-making
+- **Microsoft Power BI** – Dashboard development
+- **Power Query** – Data cleaning and transformation
+- **DAX** – Calculations and KPI development
+- **Data Modeling** – Organizing analytical data
+- **Data Visualization** – Interactive charts and reports
 
-### 🎯 Project Objective
+## 📈 Business Insights
 
-To develop an interactive Business Intelligence dashboard that enables users to monitor sales performance, identify trends, and make data-driven decisions.
+The dashboard provides an interactive way to explore:
 
-### 📸 Dashboard Preview
+- Sales performance across different cities.
+- Best-selling mobile brands and models.
+- Customer satisfaction trends.
+- Popular payment methods.
+- Monthly and daily sales patterns.
+- Important business performance indicators.
+
+## 📸 Dashboard Preview
 
 ![Samsung Mobile Sales Dashboard](dashboard.png)
 
-### 📚 Skills Demonstrated
+## 📚 Skills Demonstrated
 
 - Data Cleaning & Transformation
+- Power Query
+- DAX Calculations
 - Data Modeling
-- Dashboard Design
 - KPI Development
+- Interactive Dashboard Design
 - Business Intelligence Reporting
 - Data Visualization
+- Business Data Analysis
+
+## 🎯 Project Outcome
+
+Developed an interactive Business Intelligence dashboard that helps users explore mobile sales performance, identify business trends, and understand key sales indicators.
 
 ---
 
-⭐ If you found this project helpful, don't forget to star the repository!
+⭐ If you find this project useful, consider giving this repository a star!
